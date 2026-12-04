@@ -1,6 +1,6 @@
 ---
 title: "Testing invariants, not just examples: Property-based testing with Hypothesis"
-timestamp: 2026-10-27T08:30:01
+timestamp: 2026-12-04T08:30:01
 author:
 published: true
 description:
@@ -32,9 +32,9 @@ Level: Intermediate, comfortable with Python functions and basic testing with py
 Marlene is also the organiser of [PyLadies Brussels](https://www.meetup.com/pyladies-brussels/), where she helps create opportunities for people to learn and share knowledge about Python.
 
 
-## Length
+## Slides
 
-60 min
+[Testing invariants, not just examples: Property-based testing with Hypothesis](https://media.code-maven.com/slides/Testing-invariants-slides.pdf)
 
 
 <a class="button is-primary" href="https://luma.com/7d30pgma">register</a>
