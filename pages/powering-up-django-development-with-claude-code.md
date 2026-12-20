@@ -44,6 +44,14 @@ I am quite involved in the global Python community and was recently elected to t
 * [Future Code Maven events](https://live.code-maven.com/)
 * [Python Maven on LinkedIn](https://www.linkedin.com/showcase/python-maven/home/?viewAsMember=true)
 * [AI Maven on LinkedIn](https://www.linkedin.com/showcase/ai-code-maven/home/?viewAsMember=true)
+* [Sheena O'Connell](https://www.sheenaoc.com/)
+* [Sheena O'Connell on LinkedIn](https://www.linkedin.com/in/sheena-o-connell-0bb72527/)
+* [Prelude.tech](https://prelude.tech/)
+* [Django](https://www.djangoproject.com/)
+* [Python Software Foundation](https://www.python.org/psf-landing/)
+* [PyCon South Africa](https://za.pycon.org/)
+* [PyCon Africa](https://africa.pycon.org/)
+* [Guild of Educators](https://guildofeducators.org/)
 
 * User-invokable skill (as opposed to model-invokable)
 * What are examples of these small improvements
@@ -62,6 +70,8 @@ I am quite involved in the global Python community and was recently elected to t
 ## Timestamps
 
 * 00:00 Introduction by Gabor Szabo
+* 01:28 Introduction by Sheena O'Connell
+* 02:19 AI Fatigue
 
 
 ## Transcript
